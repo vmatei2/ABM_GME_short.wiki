@@ -1,0 +1,6 @@
+22nd March
+Discussion: 
+* Updates from previous meeting
+
+Plans until next meeting:
+* Look into RL course on Youtube from UCL - need to consider that ABMs and RL do not generally mix well because RL does not replicate human irrational behaviour
