@@ -14,4 +14,20 @@ Comments:
 * In terms of using RL - ABMs main goal is being realistic and automated trading is more and more common in the market
 
 
+### Title: An Agent-Based Model of the Flash Crash of May 6, 2010
+Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2336772
+Comments:
+* Mentions on how in public eyes, High-Frequency Trading companies are viewed as irresponsible and short-sighted, but this has been proven inaccurate
+* Existing surprisingly little academic research on the flash crash
+* Basic Building Block - Model developed by Chiarella et al 2009 ( noise, fundamentalists, chartists)
+* This model has:
+1. Stlized Traders
+2. Institutional Algorithmic Traders
+3. High Frequency Traders
+* Agents participate in the market randomly with probability based on latency parameter
+
+
+
+
+
 
