@@ -26,8 +26,10 @@ Comments:
 3. High Frequency Traders
 * Agents participate in the market randomly with probability based on latency parameter
 
-
-
-
-
-
+### Title: The Impact of Heterogenous Trading rules on the limit order book and order flows
+Link: https://www.sciencedirect.com/science/article/pii/S0165188908001437?casa_token=_7uCeB1sXhgAAAAA:FA6IqaScaEYb9BAaHQr5KVDnDY8Yb3aUazZVggdK-okLb6HkQWdsY9BqRti92fpgWgHNOKpd
+Comments:
+* Three types of agent: fundamentalist, chartist and noise trader
+* In the mode all agents know the fundamental value of the asset - which is expected follow a GBM
+* A general formula, however it is based on parameters g1, g2, g3 which are heterogeneously chosen to make an agent more chartist/noise/fundamentalist
+* Run simulation with noise trading only, fundamentalist and noise and all 3 combined
