@@ -33,3 +33,12 @@ Comments:
 * In the mode all agents know the fundamental value of the asset - which is expected follow a GBM
 * A general formula, however it is based on parameters g1, g2, g3 which are heterogeneously chosen to make an agent more chartist/noise/fundamentalist
 * Run simulation with noise trading only, fundamentalist and noise and all 3 combined
+
+### Title: Chapter 24: Agent-Based Computational Finance
+Link: https://www.sciencedirect.com/science/article/pii/S1574002105020241casa_token=_7uCeB1sXhgAAAAA:FA6IqaScaEYb9BAaHQr5KVDnDY8Yb3aUazZVggdK-okLb6HkQWdsY9BqRti92fpgWgHNOKpd
+Comments:
+* Markets are particularly appealing for agent-based methods because of several factors such as:
+     1. Efficiency and Rationality in the markets has still not reached a consensus
+     2. Financial time series contain many curious puzzles not well understood
+     3. Wealth of pricing and volume data available online that can be analysed by researchers
+* Priced often calculated as a fixed proportion of excess demand
