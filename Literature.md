@@ -42,3 +42,13 @@ Comments:
      2. Financial time series contain many curious puzzles not well understood
      3. Wealth of pricing and volume data available online that can be analysed by researchers
 * Priced often calculated as a fixed proportion of excess demand
+
+
+
+### Title: The Role of Reddit in the GameStop Short Squeeze
+Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
+* Similar findings to Lucchini, 462 most influential subredditors impacted GME returns, distribution followed a "power-law"
+* Got intraday GME data with TAQ API
+* Sentiment from Reddit 5 minutes prior has a 4-minute lagged influence on GME returns.
+* Top 5% as influential - 462 users
+* December 2020 - March 2021
