@@ -52,3 +52,6 @@ Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
 * Sentiment from Reddit 5 minutes prior has a 4-minute lagged influence on GME returns.
 * Top 5% as influential - 462 users
 * December 2020 - March 2021
+
+### Title: Trading Halt on RobinHood
+* Interesting comments on the implications of the trading halt, how it unfolded and the conspiracy theory behind it
