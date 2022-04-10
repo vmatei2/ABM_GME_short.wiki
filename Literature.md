@@ -65,7 +65,7 @@ Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
 * Application of ABM to financial market policy and macroeconomic policy is still "in its infancy"
 
 
-### Using Realistic Trading Strategies in an ABM stock market model
+### Title: Using Realistic Trading Strategies in an ABM stock market model
 
 * Has bullet points for describing **System validity** **Validation** and **Sensitivity Analysis**
 * Many interesting plots analysing results (could be reproduced on this model)
