@@ -69,3 +69,4 @@ Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
 
 * Has bullet points for describing **System validity** **Validation** and **Sensitivity Analysis**
 * Many interesting plots analysing results (could be reproduced on this model)
+* Entry and exit thresholds for Fundamentalist (paper describes nicely the parameters used)
