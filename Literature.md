@@ -55,3 +55,16 @@ Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
 
 ### Title: Trading Halt on RobinHood
 * Interesting comments on the implications of the trading halt, how it unfolded and the conspiracy theory behind it
+
+
+### Title: Agent-Based Modelling for Financial Markets
+* Giulia Iori author - City University
+* Stylized models are extremely useful for understanding how complex macro-scale phenomena emerge from micro-rules.
+* Mentions earlier literature surveys in the field
+* Section on challenges of Calibration and Validation for ABMs
+* Application of ABM to financial market policy and macroeconomic policy is still "in its infancy"
+
+
+### Using Realistic Trading Strategies in an ABM stock market model
+
+* Has bullet points for describing **System validity** **Validation** and **Sensitivity Analysis**
