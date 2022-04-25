@@ -12,3 +12,15 @@
 * Read 5 papers on RL + ABMs
 * Research papers using Black Scholes in ABM?
 * Ask about modelling Hedge Funds as fundamentalists using Black Scholes
+
+## Weeks 11/04 - 25/04
+
+* Worked on finalising and submitted IPP
+* Decided to not incorporate RL 
+* Planning to simulate "fundamental value" and allow some of the hedge funds access to this information to 
+account for HFs using AI in the market
+* Develop a more general scenario and validate on GME data
+
+### Next Week Plan
+* Read more papers on the GME event to gather data on numbers of HFs involved
+* Mostly exam prep otherwise
