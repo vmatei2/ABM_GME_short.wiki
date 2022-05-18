@@ -70,3 +70,25 @@ Link: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3873099Comments:
 * Has bullet points for describing **System validity** **Validation** and **Sensitivity Analysis**
 * Many interesting plots analysing results (could be reproduced on this model)
 * Entry and exit thresholds for Fundamentalist (paper describes nicely the parameters used)
+
+
+## Opinion Difussion
+
+### Manpiutaling Opinion Diffusion in Social Networks 
+* Working with undirected network
+* Treating it as a binary problem 
+* Find that it is computationally hard to manipulate nodes in the network
+
+### Social Choice and Social Networks
+
+• Influence on a social network is itself a social choice problem, since every individual uses some form of
+aggregation to make his decision
+
+### Opinion Formation in the Social Web: Agent-Based Simulations of Opinion Convergence and Divergence
+
+* Recent research on opinion formation in the social web- particularly blogs, comments and reviews, however they reach opposite conclusions.
+
+Many standard opinions models postulate a form of averaging of opinions towards a mean value while others assume that as a result of the interaction between two agents,
+one of them changes their opinion by adopting the opinion of the other
+
+Introduces the idea of the silent minority ==> Large part of society that has no initial formed opinion on the issue in question
