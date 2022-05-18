@@ -92,3 +92,11 @@ Many standard opinions models postulate a form of averaging of opinions towards 
 one of them changes their opinion by adopting the opinion of the other
 
 Introduces the idea of the silent minority ==> Large part of society that has no initial formed opinion on the issue in question
+
+### Phase Transition in Opinion Diffusion on Social Networks
+
+Talks about "hard-interaction" model
+
+Looks at Bayesian vs non-Bayesian approaches when modelling social interactions
+
+Introduces Deuffant -- mentions Wiesbuch - extenesion on Deuffant using scale-free network
