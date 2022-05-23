@@ -100,3 +100,42 @@ Talks about "hard-interaction" model
 Looks at Bayesian vs non-Bayesian approaches when modelling social interactions
 
 Introduces Deuffant -- mentions Wiesbuch - extenesion on Deuffant using scale-free network
+
+### Bounded confidence and social networks
+
+Herd behvaviour described by economists --> binary opinion dynamics
+
+Spreading of epidemics on scale-free networks - also an instance of binary state dynamics
+
+Bounded confidence model of continuous opinion dynamics proposed by Deffuant --> agents influence each others opinion provided that the opinions in question are 
+already close enough
+
+Add nodes iteratively to the network ==> could be used for this project to replicate how the network grows at each stage, rather than initially creating the network
+and then adding numbers later on ==> look into extracting data on how many users were on the subreddit at each point in what we will be modelling
+
+They then check clustering and transitions ==> look into phase transition for this project
+
+Conclusion: Restricting influence by a network topology does not drascitally change the behaviour of these models ==> try with random network in our project
+and observe if there are any differences
+
+
+### Opinion Dynamics and Bounded Confidence Models, Analysis and Simulation
+
+#### Very Interesting Paper
+
+Group of interacting agents may be small (example: scientists asked by UN to merge opinions) or large(example: entire society)
+
+agent opinion at time t dependent on weights assigned to opinions of other agents
+
+all opinions together at time t = opinion profile at time t
+
+there is an interesting variation of the general model - the Friedkin-Johnsen Model - opinion formation under social influence
+
+agent i adheres to his initial opinion by degree g_i and susceptible to opinions of other by (1- g_i) ==> socially influence by the other agents
+
+Figure 3 and 11 -> 3D plots of opinions over time against average opinion --> *good idea*
+
+Asymmetric confidence (what we have in our case, with opinions converging towards the higher value)
+
+do the results depend on simultaneous updating? No ==> random serial updating gives extreme opinions a better chance to survive ==> however results do not depend 
+cruciallyd on simultaneous updating
