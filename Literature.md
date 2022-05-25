@@ -139,3 +139,22 @@ Asymmetric confidence (what we have in our case, with opinions converging toward
 
 do the results depend on simultaneous updating? No ==> random serial updating gives extreme opinions a better chance to survive ==> however results do not depend 
 cruciallyd on simultaneous updating
+
+
+## GameStop
+
+### Game starts at GameStop
+
+Very good paper which quantitatiely investigates the characteristic of the dynamic social networks
+observed on WSB during the GME event 
+
+Network with robust scale-free property 
+
+Topic dispersion of most influential users is larger than that of common users
+
+Based on their findings, on top of characterising the interaction networks and participants'
+behaviours, this research also provides a new and parsimonious way to analyze and predict the stock
+price from unstructured social media data
+
+Suggests that future works could include Twitter data - interesting future avenue, however worth noting
+in my opinion that uesrs on Reddit will also be on Twitter and modelling the two networks would be the same
