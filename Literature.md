@@ -158,3 +158,14 @@ price from unstructured social media data
 
 Suggests that future works could include Twitter data - interesting future avenue, however worth noting
 in my opinion that uesrs on Reddit will also be on Twitter and modelling the two networks would be the same
+
+
+### GameStop episode - what happened and what does it mean?
+
+  - GME and Robinhood 2021 - brief introduction on Legislative and Regulatory Action 
+  - Very interesting points on market-markers, how they work and PFOF(payment for order flow and short sellers)
+  - HFTs leaving the market during the Robinhood event
+  - Stages in option trading settlement and why the Robinhood had to stop trading (NCSS ownership transfer)
+  - Robinhood customers are uninformed - evidence backed
+- Add value of options for HF class using mathematical formulas
+- Calculate Expected Price based on observed volatility values
