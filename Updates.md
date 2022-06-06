@@ -24,3 +24,15 @@ account for HFs using AI in the market
 ### Next Week Plan
 * Read more papers on the GME event to gather data on numbers of HFs involved
 * Mostly exam prep otherwise
+
+## Week 23/05 - 27/05
+
+- Want to continue on the GME event as the main subject
+- Retrieved wsb data
+- Analysing opinion diffusion papers
+- Analysing papers observing the GME event, categorising actors into more than two categories
+### Future Plans
+- Work on accurately modelling opinion diffusion throughout the network
+- Simulate network growth as a function of the commitment
+
+
