@@ -36,3 +36,11 @@ account for HFs using AI in the market
 - Simulate network growth as a function of the commitment
 
 
+
+## Week 06/06 - 10/06
+
+- Progress on social network modelling of the Reddit agents, split into Influential and Regular
+- Temporal Network which updates with a function based on the percentage change in average commitment
+- Added unit tests for helper methods
+- Visualisations of network temporal evolution, with agents with strong commitment
+- Reading literature on finacial ABMs, GME and the use of options, the role of market makers in the event
