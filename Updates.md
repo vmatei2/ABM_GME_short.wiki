@@ -44,3 +44,12 @@ account for HFs using AI in the market
 - Added unit tests for helper methods
 - Visualisations of network temporal evolution, with agents with strong commitment
 - Reading literature on finacial ABMs, GME and the use of options, the role of market makers in the event
+
+
+## Week 13/06 - 17/06
+
+- Laying out market code
+- Reddit Agents making decisions in the market
+- Found good GME paper detailing options trading and how it can be modelled
+- Supports argument of splitting agents into different classes
+- Also found paper on how agents have adapted their behaviour throughout the event, learning and becoming financially literate
