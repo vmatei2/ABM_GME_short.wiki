@@ -196,3 +196,9 @@ and was a main reasons for the stock's sharp price decline in the days following
 - In a market which was traditionally known for being dominated by investors and funds with deep pockets and
 algorithms, we had this players now witness the rise of a new market power ==> small investors able to
   build up momentum and holdings
+  
+### A note on GME, short squeezes and autodidactic herding
+
+- Paper analysing data on how Reddit users evolved in their learning over time, becoming auto-didactic
+- Claims reinforced by real-world data on google searches and youtube searches
+- Small investors vs large hf mentality: 2 good references for the David vs Goliath problem point of view
