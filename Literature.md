@@ -169,3 +169,30 @@ in my opinion that uesrs on Reddit will also be on Twitter and modelling the two
   - Robinhood customers are uninformed - evidence backed
 - Add value of options for HF class using mathematical formulas
 - Calculate Expected Price based on observed volatility values
+
+
+### Game On: Social Networks and Markets
+
+- Closed form solution for prices: a market where we have 4 types of investors: naive, fanatical, rational short-term 
+and rational long-term investors.
+  
+- Investors who keep the same view from initial period are noted as "hardheaded"
+- Retail investors bet on GME both by buying stock and call options - embedded leverage - although risky,
+they allow investors to
+  
+- Stock price rose in late January: likely played a role in the spike in January, however not a major driver
+of the rise in price, suggesting the importance of the social network (as exemplified by our model)
+  
+### Gamestop: how online 'degenerates' took on hedge funds
+
+- How can an online forum in which users employ aliases enforce adherence?
+
+- "Memes" ==> Collective action ==> seemed to work rather well, until traders were 'halted'
+
+- The halting of trading, on the basis of unprecedented market volume and volatility, clearly killed momentum 
+and was a main reasons for the stock's sharp price decline in the days following the substantial upwards
+  movements
+  
+- In a market which was traditionally known for being dominated by investors and funds with deep pockets and
+algorithms, we had this players now witness the rise of a new market power ==> small investors able to
+  build up momentum and holdings
