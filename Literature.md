@@ -178,7 +178,11 @@ and rational long-term investors.
   
 - Investors who keep the same view from initial period are noted as "hardheaded"
 - Retail investors bet on GME both by buying stock and call options - embedded leverage - although risky,
-they allow investors to
+they allow investors to greatly profit in the case they are right 
+  
+- An increasing stock price leads to buying from option market makers, leading to further stock price
+increases, and so on (a "gamma" squeeze). In other words, buying call options is similar to a pre-programmed 
+  trading strategy, where the end-investor buys more and more shares if the price rises. - as implemented in the current model
   
 - Stock price rose in late January: likely played a role in the spike in January, however not a major driver
 of the rise in price, suggesting the importance of the social network (as exemplified by our model)
