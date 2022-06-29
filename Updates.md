@@ -53,3 +53,15 @@ account for HFs using AI in the market
 - Found good GME paper detailing options trading and how it can be modelled
 - Supports argument of splitting agents into different classes
 - Also found paper on how agents have adapted their behaviour throughout the event, learning and becoming financially literate
+
+### Week 21/06 - 25/06
+
+- Hedge fund implementation using Prospect Theory
+- Close positions as agents start buying options
+- Following the halting of trading, we have a market where agents are buying/selling
+based on their perceived strategy
+    - Rational long-term look at company fundamentals if they are not 
+    committed enough to the cause
+      - Short-term investors will employ a chartist approach
+- Simulation presents market-like charactersitics, but these will need to 
+be evaluated through stylized facts
