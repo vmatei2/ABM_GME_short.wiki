@@ -65,3 +65,27 @@ based on their perceived strategy
       - Short-term investors will employ a chartist approach
 - Simulation presents market-like charactersitics, but these will need to 
 be evaluated through stylized facts
+  
+
+## Wee 28/06-01/07
+
+- Initial progress on background section
+
+- Functional implementation of option trading
+
+- Found paper talking about how "halting==> kills momentum" and hf closing positions and leaving redditors in the situation
+where the higher price becomes just that - high, almost unjustified price
+
+- Progress update meeting, on track as per the Gantt chart
+
+## Week 04-08/07
+
+- Updated work on background implementation
+
+- Observing "Weekend effect on market data"
+
+- Observing returns
+
+- Simplifying demand function of agent to simply be direct function of commitment
+
+- Trading halt behaviour through killing momentum)=
