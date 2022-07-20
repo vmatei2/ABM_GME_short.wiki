@@ -43,3 +43,14 @@ hedge funds made the decision basing on fundamental
 * Real Value will still deivate from fundamental as it's based on demand, which will be irrational as Reddit traders act mostly based on sentiment
 * Use GME event as validation for the ABM - which would represent a simulation of a social media driven short squeeze
 * Answer the question "What is the level of knowledge HFs actually have in the case of a short squeeze?"
+
+
+## 20th July
+
+- Current progress
+- Model development going well
+- Further work on the model could over-complicate it, plan for now is to focus on writing
+- In terms of model validation, extract stylized facts of GME price data over the analysed period
+- This would help justify why we need a specific short-squeeze model, rather than just any model
+- Next 2 weeks, focus on continuing work in terms of validating model - write sensitivity analysis code
+- Focus on dissertation writing, refine current contents - use same approach in terms of presenting model design as cw, but expand further
