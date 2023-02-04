@@ -54,3 +54,14 @@ hedge funds made the decision basing on fundamental
 - This would help justify why we need a specific short-squeeze model, rather than just any model
 - Next 2 weeks, focus on continuing work in terms of validating model - write sensitivity analysis code
 - Focus on dissertation writing, refine current contents - use same approach in terms of presenting model design as cw, but expand further
+
+
+### Meeting Giulio Cimini - feedback 
+
+- Paper looks good
+- We have issue with validation - in the current paper, the result is reached all the time
+    - However, it would be good to inspect under which circumstances this does not happen - the massive squeeze does not get triggered?
+      
+- Add more validation to the model - vary the number of influencers in the model, maybe check the speed of convergence?
+- Instead of the updated Deffuant model used, try the original Deffuant model, and explore the impact that has on the result
+     - Are there situations when the squeeze does not get triggered? If so, under which circumstances?
